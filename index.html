@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoFix - Мотосервис в Москве</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./images/logo.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo-group">
+            <img src="./images/logo.png" alt="Logo" class="logo-img">
+            <div class="logo-text-group">
+                <p class="logo-text-1">MOTO<span class="highlight">FIX</span></p>
+                <p class="logo-text-2">Экспертный ремонт</p>
+            </div>
+        </a>
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Открыть меню">
+        <label for="nav-toggle" class="burger" aria-hidden="true"><span></span><span></span><span></span></label>
+        <nav class="hdr-nav">
+            <a href="#hero">Главная</a>
+            <a href="#services">Услуги</a>
+            <a href="#gallery">Работы</a>
+            <a href="#masters">Мастера</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#process">Процесс</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+        <div class="tel-group">
+            <a href="tel:+74951234567" class="tel">
+                <img src="./images/Phone.png" alt="Телефон" class="tel-icon">
+                <p class="tel-number">+7 (495) 123-45-67</p>
+            </a>
+            <p class="tel-caption">Ежедневно с 09:00 до 21:00</p>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <div class="hero-title-group">
+                    <p class="hero-subtitle">Профессиональный ремонт и обслуживание мотоциклов</p>
+                    <p class="hero-title">ВАШ МОТОЦИКЛ 
+В <span class="highlight">НАДЁЖНЫХ РУКАХ</span></p>
+                </div>
+                <p class="hero-text">Диагностика, ремонт, обслуживание любых марок мотоциклов. Опытные мастера, современное оборудование, гарантия на все виды работ.</p>
+                <button class="hero-btn" onclick="document.getElementById('contacts').scrollIntoView({ behavior: 'smooth' })">Записаться на ремонт</button>
+                <div class="hero-group">
+                    <div class="hero-group-item">
+                        <img src="./images/hero_group_item_1.png" alt="Скорость" class="hero-group-item-img">
+                        <p class="hero-group-item-text">Быстрая диагностика от 30 минут</p>
+                    </div>
+                    <div class="hero-group-item">
+                        <img src="./images/hero_group_item_2.png" alt="Гарантия" class="hero-group-item-img">
+                        <p class="hero-group-item-text">Гарантия на все виды работ</p>
+                    </div>
+                    <div class="hero-group-item">
+                        <img src="./images/hero_group_item_3.png" alt="Гаечный ключ" class="hero-group-item-img">
+                        <p class="hero-group-item-text">Работаем с любыми марками и моделями</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="about">
+            <div class="title-group-black">
+                <p class="black-subtitle">ПОЧЕМУ ВЫБИРАЮТ НАС</p>
+                <p class="black-title">Наши преимущества</p>
+            </div>
+            <div class="about-content">
+                <div class="about-card">
+                    <img src="./images/about_1.png" alt="Шестерёнка" class="about-icon">
+                    <p class="about-title">Опытные мастера</p>
+                    <p class="about-desc">Стаж работы от 5 лет, специализация на мотоциклах разных брендов.</p>
+                </div>
+                <div class="about-card">
+                    <img src="./images/about_2.png" alt="Защита" class="about-icon">
+                    <p class="about-title">Современное оборудование</p>
+                    <p class="about-desc">Диагностика и ремонт на профессиональном оборудовании.</p>
+                </div>
+                <div class="about-card">
+                    <img src="./images/about_3.png" alt="Гарантия" class="about-icon">
+                    <p class="about-title">Гарантия на работы</p>
+                    <p class="about-desc">Предоставляем гарантию на все виды услуг, действующую до 6 месяцев.</p>
+                </div>
+                <div class="about-card">
+                    <img src="./images/about_4.png" alt="Скорость" class="about-icon">
+                    <p class="about-title">Быстрое обслуживание</p>
+                    <p class="about-desc">Стандартная диагностика от 30 минут, большинство работ — в день обращения.</p>
+                </div>
+                <div class="about-card">
+                    <img src="./images/about_5.png" alt="Лайк" class="about-icon">
+                    <p class="about-title">Честные цены</p>
+                    <p class="about-desc">Без скрытых платежей. Согласовываем стоимость до начала работ.</p>
+                </div>
+            </div>
+        </section>
+        <section class="services" id="services">
+            <div class="title-group-white">
+                <p class="white-subtitle">УСЛУГИ И ЦЕНЫ</p>
+                <p class="white-title">Популярные услуги</p>
+            </div>
+            <div class="services-content">
+                <div class="services-cards">
+                    <div class="service-card">
+                        <img src="./images/service_1.png" alt="Диагностика" class="service-icon">
+                        <div class="service-text">
+                            <p class="service-title">Диагностика</p>
+                            <p class="service-desc">Компьютерная и визуальная диагностика мотоцикла</p>
+                            <p class="service-price">от 1 000 ₽</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <img src="./images/service_2.png" alt="Двигатель" class="service-icon">
+                        <div class="service-text">
+                            <p class="service-title">Ремонт двигателя</p>
+                            <p class="service-desc">Дефектовка, замена деталей, настройка двигателя</p>
+                            <p class="service-price">от 5 000 ₽</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <img src="./images/service_3.png" alt="Электрика" class="service-icon">
+                        <div class="service-text">
+                            <p class="service-title">Электрика</p>
+                            <p class="service-desc">Поиск и устранение неисправностей</p>
+                            <p class="service-price">от 1 500 ₽</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <img src="./images/service_4.png" alt="Техническое обслуживание" class="service-icon">
+                        <div class="service-text">
+                            <p class="service-title">Техническое обслуживание</p>
+                            <p class="service-desc">Замена масел, фильтров, проверка узлов и систем</p>
+                            <p class="service-price">от 2 500 ₽</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <img src="./images/service_5.png" alt="Ремонт" class="service-icon">
+                        <div class="service-text">
+                            <p class="service-title">Ремонт ходовой части</p>
+                            <p class="service-desc">Подвеска, тормоза, рулевое управление</p>
+                            <p class="service-price">от 2 000 ₽</p>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <img src="./images/service_6.png" alt="Шина" class="service-icon">
+                        <div class="service-text">
+                            <p class="service-title">Шиномонтаж</p>
+                            <p class="service-desc">Замена, балансировка, ремонт шин</p>
+                            <p class="service-price">от 600 ₽</p>
+                        </div>
+                    </div>
+                </div>
+                <img src="./images/service_img.png" alt="Мастер по ремонту мотоциклов" class="service-img">
+            </div>
+        </section>
+        <section class="gallery" id="gallery">
+            <div class="title-group-black">
+                <p class="black-subtitle">ГАЛЕРЕЯ РАБОТ</p>
+                <p class="black-title">Наши работы</p>
+            </div>
+            <div class="gallery-content">
+                <div class="gallery-card">
+                    <img src="./images/gallery_1.png" alt="Ремонт двигателя" class="gallery-img">
+                    <div class="gallery-text">
+                        <p class="gallery-title">Ремонт двигателя</p>
+                        <p class="gallery-subtitle">Yamaha MT-07</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="./images/gallery_2.png" alt="Полное ТО" class="gallery-img">
+                    <div class="gallery-text">
+                        <p class="gallery-title">Полное ТО</p>
+                        <p class="gallery-subtitle">Kawasaki Ninja 650</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="./images/gallery_3.png" alt="Замена тормозов" class="gallery-img">
+                    <div class="gallery-text">
+                        <p class="gallery-title">Замена тормозов</p>
+                        <p class="gallery-subtitle">BMW R 1200 GS</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="./images/gallery_4.png" alt="Диагностика электрики" class="gallery-img">
+                    <div class="gallery-text">
+                        <p class="gallery-title">Диагностика электрики</p>
+                        <p class="gallery-subtitle">Honda CBR 600RR</p>
+                    </div>
+                </div>
+                <div class="gallery-card">
+                    <img src="./images/gallery_5.png" alt="Сезонное обслуживание" class="gallery-img">
+                    <div class="gallery-text">
+                        <p class="gallery-title">Сезонное обслуживание</p>
+                        <p class="gallery-subtitle">Ducati Monster</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="masters" id="masters">
+            <div class="title-group-white">
+                <p class="white-subtitle">НАШИ МАСТЕРА</p>
+                <p class="white-title">Профессионалы своего дела</p>
+            </div>
+            <div class="masters-content">
+                <div class="master-card">
+                    <img src="./images/master_1.png" alt="Алексей Кузнецов" class="master-img">
+                    <div class="master-text">
+                        <div class="master-info">
+                            <p class="master-title">Алексей Кузнецов</p>
+                            <p class="master-caption">Главный механик</p>
+                            <p class="master-caption">Опыт: 12 лет</p>
+                        </div>
+                        <p class="master-desc">Специализация: двигатели, сложный ремонт, тюнинг</p>
+                    </div>
+                </div>
+                <div class="master-card">
+                    <img src="./images/master_2.png" alt="Игорь Смирнов" class="master-img">
+                    <div class="master-text">
+                        <div class="master-info">
+                            <p class="master-title">Игорь Смирнов</p>
+                            <p class="master-caption">Механик</p>
+                            <p class="master-caption">Опыт: 8 лет</p>
+                        </div>
+                        <p class="master-desc">Специализация: ходовая часть, тормоза, подвеска</p>
+                    </div>
+                </div>
+                <div class="master-card">
+                    <img src="./images/master_3.png" alt="Дмитрий Петров" class="master-img">
+                    <div class="master-text">
+                        <div class="master-info">
+                            <p class="master-title">Дмитрий Петров</p>
+                            <p class="master-caption">Электрик</p>
+                            <p class="master-caption">Опыт: 7 лет</p>
+                        </div>
+                        <p class="master-desc">Специализация: электрика, установка дополнительного оборудования</p>
+                    </div>
+                </div>
+                <div class="master-card">
+                    <img src="./images/master_4.png" alt="Сергей Иванов" class="master-img">
+                    <div class="master-text">
+                        <div class="master-info">
+                            <p class="master-title">Сергей Иванов</p>
+                            <p class="master-caption">Диагност</p>
+                            <p class="master-caption">Опыт: 5 лет</p>
+                        </div>
+                        <p class="master-desc">Специализация: диагностика, настройка, регулировка</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="reviews" id="reviews">
+            <div class="title-group-black">
+                <p class="black-subtitle">ОТЗЫВЫ О НАС</p>
+                <p class="black-title">Что говорят наши клиенты</p>
+            </div>
+            <div class="reviews-content">
+                <div class="review-card">
+                    <div class="review-info">
+                        <img src="./images/review_1.png" alt="Иван Соколов" class="review-img">
+                        <div class="review-text">
+                            <p class="review-title">Иван Соколов</p>
+                            <p class="review-stars">★★★★★</p>
+                        </div>
+                    </div>
+                    <div class="review-desc">Отличный сервис! Быстро нашли проблему с электрикой, всё сделали за день. Цены адекватные, мастера — профессионалы.</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-info">
+                        <img src="./images/review_2.png" alt="Валентин Добринов" class="review-img">
+                        <div class="review-text">
+                            <p class="review-title">Валентин Добринов</p>
+                            <p class="review-stars">★★★★★</p>
+                        </div>
+                    </div>
+                    <div class="review-desc">Делал ТО перед сезоном. Всё чётко, по регламенту, без лишних навязываний. Однозначно рекомендую!</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-info">
+                        <img src="./images/review_3.png" alt="Олег Соболев" class="review-img">
+                        <div class="review-text">
+                            <p class="review-title">Олег Соболев</p>
+                            <p class="review-stars">★★★★★</p>
+                        </div>
+                    </div>
+                    <div class="review-desc">Отремонтировали двигатель после падения. Сделали качественно, дали гарантию. Рекомендую!</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-info">
+                        <img src="./images/review_4.png" alt="Елена Гаврилова" class="review-img">
+                        <div class="review-text">
+                            <p class="review-title">Елена Гаврилова</p>
+                            <p class="review-stars">★★★★★</p>
+                        </div>
+                    </div>
+                    <div class="review-desc">Обратилась на обслуживание мотоцикла перед сезоном. Всё сделали быстро и качественно.</div>
+                </div>
+            </div>
+        </section>
+        <section class="process" id="process">
+            <div class="title-group-white">
+                <div class="white-subtitle">КАК МЫ РАБОТАЕМ</div>
+                <div class="white-title">Простой и понятный процесс</div>
+            </div>
+            <div class="process-content">
+                <div class="process-card">
+                    <p class="process-number">1</p>
+                    <div class="process-card-content">
+                        <img src="./images/process_1.png" alt="Заявка" class="process-icon">
+                        <p class="process-title">Заявка</p>
+                        <p class="process-text">Оставляете заявку на сайте, по телефону или в мессенджере.</p>
+                    </div>
+                </div>
+                <div class="process-card">
+                    <p class="process-number">2</p>
+                    <div class="process-card-content">
+                        <img src="./images/process_2.png" alt="Диагностика" class="process-icon">
+                        <p class="process-title">Диагностика</p>
+                        <p class="process-text">Проводим диагностику и оцениваем объем работ.</p>
+                    </div>
+                </div>
+                <div class="process-card">
+                    <p class="process-number">3</p>
+                    <div class="process-card-content">
+                        <img src="./images/process_3.png" alt="Ремонт" class="process-icon">
+                        <p class="process-title">Ремонт</p>
+                        <p class="process-text">Выполняем работу на современном оборудовании.</p>
+                    </div>
+                </div>
+                <div class="process-card">
+                    <p class="process-number">4</p>
+                    <div class="process-card-content">
+                        <img src="./images/process_4.png" alt="Готово" class="process-icon">
+                        <p class="process-title">Готово</p>
+                        <p class="process-text">Проверяем, тестируем и выдаем гарантию.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="contacts" id="contacts">
+            <div class="title-group-black">
+                <p class="black-subtitle">КОНТАКТЫ И КАРТА</p>
+                <p class="black-title">Ждём вас в нашем мотосервисе</p>
+            </div>
+            <div class="contacts-content">
+                <div class="contacts-list">
+                    <div class="contact">
+                        <img src="./images/contact_1.png" alt="Телефон" class="contact-icon">
+                        <div class="contact-text">
+                            <p class="contact-title">+7 (495) 123-45-67</p>
+                            <p class="contact-subtitle">Принимаем звонки с 09:00 до 21:00</p>
+                        </div>
+                    </div>
+                    <div class="contact">
+                        <img src="./images/contact_2.png" alt="Email" class="contact-icon">
+                        <div class="contact-text">
+                            <p class="contact-title">info@motofix.ru</p>
+                            <p class="contact-subtitle">Ответим в течение 30 минут</p>
+                        </div>
+                    </div>
+                    <div class="contact">
+                        <img src="./images/contact_3.png" alt="Адрес" class="contact-icon">
+                        <div class="contact-text">
+                            <p class="contact-title">г. Москва, ул. Автомобильная, д. 12</p>
+                            <p class="contact-subtitle">Метро Римская, 15 минут пешком</p>
+                        </div>
+                    </div>
+                    <div class="contact">
+                        <img src="./images/contact_4.png" alt="График" class="contact-icon">
+                        <div class="contact-text">
+                            <p class="contact-title">Работаем без выходных</p>
+                            <p class="contact-subtitle">Пн-Пт с 09:00 до 21:00</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://yandex.ru/maps/" target="_blank"><img src="./images/map.png" alt="Карта" class="map"></a> 
+                <form id="contact-form" class="contact-form">
+                    <p class="form-title">Записаться на ремонт</p>
+                    <div class="form-group">
+                        <input type="hidden" name="access_key" value="9852b910-707f-4963-a730-757442e89004">
+                        <input type="hidden" name="subject" value="Новая заявка с сайта MotoFix">
+                        <input type="hidden" name="from_name" value="MotoFix">
+                        <input type="checkbox" name="botcheck" style="display: none;">
+
+                        <input type="text" name="name" placeholder="Ваше имя" required>
+                        <input type="tel" name="phone" placeholder="Телефон" required>
+                        <textarea name="message" rows="2" placeholder="Комментарий (необязательно)"></textarea>
+                        <button type="submit" class="form-btn">Отправить заявку</button>
+        
+                        <div id="form-result" style="margin-top: 5px; font-size: 14px;"></div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="left-group">
+            <a href="index.html" class="logo-group">
+                <img src="./images/logo.png" alt="Logo" class="logo-img">
+                <div class="logo-text-group">
+                    <p class="logo-text-1">MOTO<span class="highlight">FIX</span></p>
+                    <p class="logo-text-2">Экспертный ремонт</p>
+                </div>
+            </a>
+            <p class="copyright">© 2026 MOTOFIX. Все права защищены.</p>
+        </div>
+        <div class="right-group">
+            <div class="social-group">
+                <a href="https://m.vk.ru/" target="_blank"><img src="./images/VK.png" alt="" class="social"></a>
+                <a href="https://ok.ru/" target="_blank"><img src="./images/OK.png" alt="" class="social"></a>
+            </div>
+            <div class="tel-group">
+            <a href="tel:+74951234567" class="tel">
+                <img src="./images/Phone.png" alt="Телефон" class="tel-icon">
+                <p class="tel-number">+7 (495) 123-45-67</p>
+            </a>
+            <p class="tel-caption">Ежедневно с 09:00 до 21:00</p>
+        </div>
+        </div>
+    </footer>
+    <script src="./script.js"></script>
+</body>
+</html>
